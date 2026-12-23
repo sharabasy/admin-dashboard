@@ -1,9 +1,11 @@
 {
+  "redirects": [
+    { "source": "/", "destination": "/admin-panel/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/admin-panel/static/(.*)", "destination": "/static/$1" },
     { "source": "/admin-panel/manifest.json", "destination": "/manifest.json" },
     { "source": "/admin-panel/favicon.ico", "destination": "/favicon.ico" },
-    { "source": "/admin-panel/(.*)", "destination": "/index.html" },
-    { "source": "/", "destination": "/index.html" }
+    { "source": "/admin-panel/(.*)", "destination": "/index.html" }
   ]
 }
