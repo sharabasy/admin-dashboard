@@ -42,7 +42,8 @@ const NavBar = ({ menuToggle }) => {
                             <div className='nav-bar--card--img flex-row-center radius-circular'>
                                 {userData.img === 'NO IMAGE' ?
                                     <Canvas name={userData.name} borderRadius='50%' width={50} height={50} fontSize={'28px'} /> :
-                                    <img src={userData.img} className='white-bg' alt='admin-pic' style={{ width: '40px', height: '40px', objectFit: 'cover', borderRadius: '50%' }} />}
+                                    <img src={userData.img?.startsWith('data:') || userData.img?.startsWith('http') ? userData.img : `https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/${userData.img}`} className='white-bg' alt='admin-pic' style={{ width: '40px', height: '40px', objectFit: 'cover', borderRadius: '50%' }} />
+                                }
                             </div>
                             <p className={`nav-bar--card--content space-none inter ${mode === 'dark-mode' ? 'gray' : 'orange'} margin-4px-H size-12px`}>Hi, {firstName}</p>
                             <div className={`nav-bar--card--tag flex-row-center ${mode === 'dark-mode' ? 'gray' : 'white'} inter size-12px radius-5px shadow-5px`}>
