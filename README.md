@@ -5,6 +5,14 @@ Admin dashboard for the Actore e-commerce platform — originally my graduation 
 **Live demo:** https://actore-store.vercel.app/
 **Backend API:** https://cella-admin-api.sharabasy.workers.dev
 
+### Try it
+
+| Email | Password |
+|---|---|
+| boodysharabas+demo@gmail.com | Demo@12345 |
+
+This is a shared demo admin account with sample data — feel free to explore and edit. Please don't change its password; password-reset codes are sent to the owner's inbox.
+
 ## What it does
 
 - Secure admin login with a full auth cycle: login, token refresh, forgot/change password with email OTP
