@@ -1,6 +1,9 @@
 {
   "rewrites": [
-    { "source": "/admin-panel/(.*)", "destination": "/admin-panel/index.html" },
-    { "source": "/", "destination": "/admin-panel/index.html" }
+    { "source": "/admin-panel/static/(.*)", "destination": "/static/$1" },
+    { "source": "/admin-panel/manifest.json", "destination": "/manifest.json" },
+    { "source": "/admin-panel/favicon.ico", "destination": "/favicon.ico" },
+    { "source": "/admin-panel/(.*)", "destination": "/index.html" },
+    { "source": "/", "destination": "/index.html" }
   ]
 }
