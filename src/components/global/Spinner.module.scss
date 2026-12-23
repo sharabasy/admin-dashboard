@@ -1,0 +1,27 @@
+:local {
+    .loading {
+        width: 60px;
+        height: 60px;
+        border: 5px solid rgba(0, 0, 0, 0.1);
+        border-left-color: #fc6011;
+        border-radius: 50%;
+        margin-bottom: 20px;
+        animation: loading-animation 1s linear infinite;
+
+        &--dark {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(0, 0, 0, 0.1);
+            border-left-color: #d14e0d;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            animation: loading-animation 1s linear infinite;
+        }
+    }
+
+    @keyframes loading-animation {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+}

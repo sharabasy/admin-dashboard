@@ -1,0 +1,49 @@
+.mob-menu {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 320px;
+    height: 100%;
+    border-radius: 0px 15px 15px 0px;
+    box-sizing: border-box;
+    padding: 20px 15px;
+    overflow: hidden;
+    z-index: 50;
+
+    &--logo {
+        width: 150px;
+    }
+
+    &--body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+
+        &--description {
+            margin-left: 15px;
+        }
+
+        & a {
+            width: 100%;
+            outline: none;
+            text-decoration: none;
+        }
+
+        & a.active i,
+        & a.active span {
+            color: #242526;
+        }
+
+        & .ps__thumb-y,
+        & .ps__rail-y {
+            top: 0 !important;
+            height: 0 !important;
+        }
+    }
+}
+
+@media (min-width: 993px) {
+    .mob-menu {
+        display: none !important;
+    }
+}

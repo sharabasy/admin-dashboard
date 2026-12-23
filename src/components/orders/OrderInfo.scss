@@ -1,0 +1,9 @@
+.order-info {
+    box-sizing: border-box;
+    padding: 10px;
+
+    &-money {
+        border-bottom: 2px solid #fc6011;
+        margin: 2px;
+    }
+}
