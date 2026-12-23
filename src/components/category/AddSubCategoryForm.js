@@ -36,7 +36,7 @@ const AddSubCategoryForm = ({ popupToggle,data }) => {
         data.append('path', 'category/profile');
         data.append('file', e.target.files[0]);
         dispatch(subCategoryActions.addSubCategoryPicture(data, (response) => {
-            setSubCategory('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setSubCategory('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 

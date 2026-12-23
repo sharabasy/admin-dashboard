@@ -168,7 +168,7 @@ export const AddProduct = () => {
             data.append('path', 'products');
             data.append('file', file);
             dispatch(productActions.addProductPicture(data, (response) => {
-                const url = 'http://www.actore.store/api/file-manager/file/' + response.data.data;
+                const url = 'https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data;
                 album.photos.push({ 'URL': url });
             }));
         }
@@ -180,7 +180,7 @@ export const AddProduct = () => {
         data.append('path', '3DModels');
         data.append('file', e.target.files[0]);
         dispatch(productActions.addProduct3DModel(data, (response) => {
-            const url = 'http://www.actore.store/api/file-manager/file/' + response.data.data;
+            const url = 'https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data;
             setModel(url);
         }));
     }

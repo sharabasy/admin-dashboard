@@ -319,7 +319,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/profile');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setdriverImg('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setdriverImg('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -329,7 +329,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/nationalId');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setNationalIdImgFront('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setNationalIdImgFront('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -339,7 +339,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/vehicleLicense');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setVehicleLicenseImgFront('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setVehicleLicenseImgFront('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -349,7 +349,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/vehicleLicense');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setVehicleLicenseImgBack('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setVehicleLicenseImgBack('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -359,7 +359,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/driverApplicationLicense');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setDriverLicenseImgFront('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setDriverLicenseImgFront('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -369,7 +369,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/driverApplicationLicense');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setDriverLicenseImgBack('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setDriverLicenseImgBack('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -379,7 +379,7 @@ const EditDriverApplicationForm = ({ popupToggle }) => {
         data.append('path', 'driverApplication/nationalId');
         data.append('file', e.target.files[0]);
         dispatch(driverApplicationActions.addDriverApplicationPicture(data, (response) => {
-            setNationalIdImgBack('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setNationalIdImgBack('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 

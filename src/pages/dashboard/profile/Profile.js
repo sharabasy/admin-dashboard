@@ -45,7 +45,7 @@ const Profile = () => {
         data.append('file', e.target.files[0]);
 
         dispatch(authActions.changeProfileImage(data, (response) => {
-            setAdminIMG('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setAdminIMG('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 
@@ -73,8 +73,7 @@ const Profile = () => {
                     <div className='profile--img flex-col-center radius-circular'>
                         {adminIMG === 'NO IMAGE' ?
                             <Canvas name={userData.name} borderRadius='50%' width={55} height={55} fontSize={'42px'} /> :
-                            <img src={adminIMG?.startsWith('data:') || adminIMG?.startsWith('http') ? adminIMG : `https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/${adminIMG}`} className='white-bg' alt='' style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-                        }
+                            <img src={adminIMG} className='white-bg' alt='' style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}
                     </div>
                     <div className='profile--change-img flex-row-center radius-circular'>
                         <label className='full-width size-16px' htmlFor='profile-picture'>

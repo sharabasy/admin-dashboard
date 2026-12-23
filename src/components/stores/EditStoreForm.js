@@ -216,7 +216,7 @@ const EditStoreForm = ({ popupToggle }) => {
         data.append('path', 'store/profile');
         data.append('file', e.target.files[0]);
         dispatch(storeActions.addStorePicture(data, (response) => {
-            setStoreIMG('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setStoreIMG('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 

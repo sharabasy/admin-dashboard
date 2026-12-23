@@ -36,7 +36,7 @@ const AddMainCategoryForm = ({ popupToggle, data }) => {
         data.append('path', 'category/profile');
         data.append('file', e.target.files[0]);
         dispatch(mainCategoryActions.addMainCategoryPicture(data, (response) => {
-            setMainCategory('http://www.actore.store/api/file-manager/file/' + response.data.data);
+            setMainCategory('https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data);
         }))
     }
 

@@ -100,7 +100,7 @@ export const EditProduct = () => {
         data.append('path', 'products');
         data.append('file', event.target.files[0]);
         dispatch(productActions.addProductPicture(data, (response) => {
-            const url = 'http://www.actore.store/api/file-manager/file/' + response.data.data;
+            const url = 'https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data;
             album.imgURL = url;
             dispatch(productActions.addProductImage({ _id: productData._id, imgURL: album.imgURL }));
         }));
@@ -115,7 +115,7 @@ export const EditProduct = () => {
         data.append('path', '3DModels');
         data.append('file', e.target.files[0]);
         dispatch(productActions.addProduct3DModel(data, (response) => {
-            const url = 'http://www.actore.store/api/file-manager/file/' + response.data.data;
+            const url = 'https://cella-admin-api.sharabasy.workers.dev/api/file-manager/file/' + response.data.data;
             setModel(url);
         }));
     };
