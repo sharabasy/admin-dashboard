@@ -16,7 +16,13 @@ self.addEventListener('push', (event) => {
         badge: '/admin-panel/favicon.ico',
         data: { url: payload.url || '/admin-panel/' },
     };
-    event.waitUntil(self.registration.showNotification(title, options));
+    event.waitUntil(Promise.all([
+        self.registration.showNotification(title, options),
+        // Tell open dashboard tabs to refresh the bell badge immediately.
+        clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
+            windowClients.forEach((client) => client.postMessage({ type: 'push-notification' }));
+        }),
+    ]));
 });
 
 self.addEventListener('notificationclick', (event) => {
