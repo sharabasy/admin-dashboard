@@ -132,6 +132,21 @@ const Login = () => {
             <button type="submit" className={`login--btn full-width orange-bg ${mode === 'dark-mode' ? 'gray' : 'white'} inter pointer radius-10px shadow-2px`}>
                 LOG IN
             </button>
+            <div className="full-width flex-col-center margin-12px-V radius-10px shadow-2px" style={{ padding: '12px', border: '1px dashed #f97316' }}>
+                <p className="inter gray size-14px space-none">Just visiting? Try the demo account</p>
+                <p className="inter gray size-12px margin-6px-V">boodysharabas+demo@gmail.com / Demo@12345</p>
+                <button
+                    type="button"
+                    className="orange-bg white inter pointer radius-10px shadow-2px"
+                    style={{ padding: '8px 16px', border: 'none' }}
+                    onClick={() => {
+                        emailChangedHandler({ target: { value: 'boodysharabas+demo@gmail.com' } });
+                        passwordChangedHandler({ target: { value: 'Demo@12345' } });
+                    }}
+                >
+                    Fill demo login
+                </button>
+            </div>
             <div className="full-width flex-row-left-start">
                 <NavLink to={'/admin-panel/login/forget-password'} style={{ textDecoration: 'none' }} className={`space-none inter ${mode === 'dark-mode' ? 'gray' : 'orange'} size-14px margin-12px-H pointer`}>Forget password</NavLink>
             </div>
