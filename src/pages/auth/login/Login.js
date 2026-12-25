@@ -132,7 +132,7 @@ const Login = () => {
             <button type="submit" className={`login--btn full-width orange-bg ${mode === 'dark-mode' ? 'gray' : 'white'} inter pointer radius-10px shadow-2px`}>
                 LOG IN
             </button>
-            <div className="full-width flex-col-center margin-12px-V radius-10px shadow-2px" style={{ padding: '12px', border: '1px dashed #f97316' }}>
+            <div className="login--slot--demo full-width flex-col-center margin-12px-V radius-10px shadow-2px" style={{ padding: '12px', border: '1px dashed #f97316' }}>
                 <p className="inter gray size-14px space-none">Just visiting? Try the demo account</p>
                 <p className="inter gray size-12px margin-6px-V">boodysharabas+demo@gmail.com / Demo@12345</p>
                 <button
